@@ -1,0 +1,25 @@
+# Data files (too large for GitHub)
+train_data.csv
+val_data.csv
+test_data.csv
+
+# Submission files (intermediate experiments)
+submission*.csv
+
+# Model artifacts (large binary files)
+models/*.pkl
+models/*.pt
+
+# Score files
+scores/*.csv
+
+# Saved feature CSVs
+scores/train_features.csv
+
+# OS files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Claude local settings
+.claude/settings.local.json
